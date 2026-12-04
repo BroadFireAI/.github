@@ -218,7 +218,7 @@ Cross-cutting organisations we track that span multiple research directions.
 
 ### Industrial AI
 
-[Forgis](https://www.forgis.com/) · Foundry
+[Forgis](https://www.forgis.com/) · [Foundry Robotics](https://foundryrobotics.ai/)
 
 ### Products
 
