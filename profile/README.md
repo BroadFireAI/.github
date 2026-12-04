@@ -4,7 +4,7 @@
 
 **Research interests**
 
-representation learning · causality · self-supervised learning · transcendental memory · large-scale optimisation · distributed training · efficient inference
+representation learning · causality · self-supervised learning · transcendental memory · large-scale optimisation · distributed training · efficient inference · neuroscience and psychology · neurosymbolic world models · recursive self-improvement · AI-assisted algorithm discovery · ASI safety (singular learning theory)
 
 ---
 
@@ -30,16 +30,20 @@ We develop methods for real-time 3D scene understanding — monocular depth esti
 * [Kelly Yutong He](https://kellyyutonghe.github.io/) (CMU; guided diffusion, SDEdit)
 * [Ying Wang](https://yingwangg.github.io/) (NYU CILVR; latent planning, AdaJEPA)
 * [Ray Wang](https://raywang4.github.io/) (UC Berkeley; Equilibrium Matching, generative vision)
+* Yann LeCun
+* Randall Balestriero
 
 **Companies**
 
-[Overworld](https://over.world/) · [Odyssey](https://odyssey.ml/) · [Black Forest Labs](https://bfl.ai/) · [World Labs](https://www.worldlabs.ai/) · [Runway](https://runwayml.com/) · [Skywork AI](https://skywork.ai/)
+[Overworld](https://over.world/) · [Odyssey](https://odyssey.ml/) · [Black Forest Labs](https://bfl.ai/) · [World Labs](https://www.worldlabs.ai/) · [Runway](https://runwayml.com/) · [Skywork AI](https://skywork.ai/) · Sand.ai
 
 **Readings**
 
 * [Energy-Based Models (MIT, Yilun Du & Shuang Li)](https://energy-based-model.github.io/Energy-based-Model-MIT/)
 * [ICLR 2026 Workshop on World Models](https://iclr.cc/virtual/2026/workshop/10000799)
 * [World Models Explained (Pebblous)](https://blog.pebblous.ai/project/AgenticAI/world-model-rise/en/)
+* Awesome World Model
+* Awesome Latent Space
 
 ### Neurosymbolic & Hierarchical Reinforcement Learning
 
@@ -56,13 +60,14 @@ We design architectures that combine neural perception with symbolic program ind
 
 **Companies**
 
-[Symbolica](https://symbolica.ai/) · [Logical Intelligence](https://logicalintelligence.com/) · [Symbolic Mind](https://symbolicmind.ai/) · [Sapient Intelligence](https://sapient.inc/) · [Agentic Learning AI Lab](https://agenticlearning.ai/) · [PlantingSpace](https://planting.space/) · [EquiLibre Technologies](https://www.equilibretechnologies.com/) · [AMI Labs](https://amilabs.xyz/) · [Ndea](https://ndea.com/) · [Laude Institute](https://www.laude.org/) · [ARC Prize Foundation](https://arcprize.org/) · [Axiom Math](https://axiommath.ai/)
+[Symbolica](https://symbolica.ai/) · [Logical Intelligence](https://logicalintelligence.com/) · [Symbolic Mind](https://symbolicmind.ai/) · [Sapient Intelligence](https://sapient.inc/) · [Agentic Learning AI Lab](https://agenticlearning.ai/) · [PlantingSpace](https://planting.space/) · [EquiLibre Technologies](https://www.equilibretechnologies.com/) · [AMI Labs](https://amilabs.xyz/) · [Ndea](https://ndea.com/) · [Laude Institute](https://www.laude.org/) · [ARC Prize Foundation](https://arcprize.org/) · [Axiom Math](https://axiommath.ai/) · Ineffable Labs · Adaption · Unconventional AI · AnimaLabs · Noeri.AI · Zyphra
 
 **Readings**
 
 * [Centaur AI Institute](https://www.centaurinstitute.org/)
 * [IBM Research: Neuro-Symbolic AI](https://research.ibm.com/topics/neuro-symbolic-ai)
 * [Turing Institute Neuro-Symbolic AI Interest Group](https://www.turing.ac.uk/research/interest-groups/neuro-symbolic-ai)
+* Awesome NeuroSymbolic AI
 
 ### Mechanistic Interpretability
 
@@ -74,7 +79,7 @@ We study the internal representations of neural networks to understand *how* and
 
 **Companies**
 
-[Goodfire](https://www.goodfire.ai/) · [Martian](https://withmartian.com/) · [WhiteBox Research](https://www.whiteboxresearch.org/) · [Sakana AI](https://sakana.ai/) · [Nous Research](https://nousresearch.com/) · [J-Space Research](https://jspace.com/) (AI safety)
+[Goodfire](https://www.goodfire.ai/) · [Martian](https://withmartian.com/) · [WhiteBox Research](https://www.whiteboxresearch.org/) · [Sakana AI](https://sakana.ai/) · [Nous Research](https://nousresearch.com/) · [J-Space Research](https://jspace.com/) (AI safety) · Timaeus / Resolution · Softmax · Tilde Research · Simplex AI
 
 **Readings**
 
@@ -116,7 +121,7 @@ We contribute to the Julia and Python scientific computing ecosystems, particula
 
 **Companies**
 
-[Cell Bauhaus](https://cellbauhaus.com/) · [Prima Mente](https://www.primamente.com/) · [CZI Virtual Cells Platform](https://virtualcellmodels.cziscience.com/) · [Boltz](https://boltz.bio/) · [Pumas AI](https://pumas.ai) · [Aeolus](https://aeolus.earth/) · [Godela](https://godela.ai/) · [Lazy Dynamics](https://lazydynamics.com/)
+[Cell Bauhaus](https://cellbauhaus.com/) · [Prima Mente](https://www.primamente.com/) · [CZI Virtual Cells Platform](https://virtualcellmodels.cziscience.com/) · [Boltz](https://boltz.bio/) · [Pumas AI](https://pumas.ai) · [Aeolus](https://aeolus.earth/) · [Godela](https://godela.ai/) · [Lazy Dynamics](https://lazydynamics.com/) · Helaina · Goodfire · HHMI · Google DeepMind · Isomorphic Labs · Ginkgo Bioworks · Lila Sciences · InspireHEP · A*STAR SIPGA · Tsinghua journals
 
 ### Human Centered AI & Mixed Reality
 
@@ -134,7 +139,7 @@ and real-time 3D rendering pipelines for accessible immersive experiences.
 
 **Companies**
 
-[Hume AI](https://www.hume.ai/) · [Humans&](https://humansand.ai/) · [Infold Games](https://www.infoldgames.com/en/home) · [Game Science](https://www.gamesci.com.cn/) · [Ubisoft](https://www.ubisoft.com/) · [Scopely](https://www.scopely.com/) · [CodeWeavers](https://www.codeweavers.com/)
+[Hume AI](https://www.hume.ai/) · [Humans&](https://humansand.ai/) · [Infold Games](https://www.infoldgames.com/en/home) · [Game Science](https://www.gamesci.com.cn/) · [Ubisoft](https://www.ubisoft.com/) · [Scopely](https://www.scopely.com/) · [CodeWeavers](https://www.codeweavers.com/) · World Labs · Neuralink · Sand.ai · Overworld · Odyssey · Runway
 
 ### Embodied AI
 
@@ -148,7 +153,7 @@ We investigate agents that act in the physical world - dexterous manipulation, v
 
 **Companies**
 
-[XPENG Robotics](https://www.xpeng.com/) · [1X](https://www.1x.tech/) · [Figure](https://www.figure.ai/) · [Physical Intelligence](https://www.physicalintelligence.company/) · [Waymo](https://waymo.com/) · [Menlo Research](https://menlo.ai/) (ASIMOV) · [Sharpa](https://www.sharpa.com/) · [Halter](https://www.halterhq.com/) · [Anduril](https://www.anduril.com/) · [Palantir](https://www.palantir.com/) · [Northwood Space](https://www.northwoodspace.io/) · [P-1 AI](https://p-1.ai/)
+[XPENG Robotics](https://www.xpeng.com/) · [1X](https://www.1x.tech/) · [Figure](https://www.figure.ai/) · [Physical Intelligence](https://www.physicalintelligence.company/) · [Waymo](https://waymo.com/) · [Menlo Research](https://menlo.ai/) (ASIMOV) · [Sharpa](https://www.sharpa.com/) · [Halter](https://www.halterhq.com/) · [Anduril](https://www.anduril.com/) · [Palantir](https://www.palantir.com/) · [Northwood Space](https://www.northwoodspace.io/) · [P-1 AI](https://p-1.ai/) · Keen Technologies · Reward AI · Sunday Robotics · Dream Labs · Allen Institute
 
 ### AI Scientists & Agentic Evaluation
 
@@ -191,7 +196,71 @@ Cross-cutting organisations we track that span multiple research directions.
 
 ### Compute Infrastructure
 
-[SF Compute](https://sfcompute.com/) · [Cast AI](https://cast.ai/) · [Prime Intellect](https://www.primeintellect.ai/)
+[SF Compute](https://sfcompute.com/) · [Cast AI](https://cast.ai/) · [Prime Intellect](https://www.primeintellect.ai/) · National Compute · Baseten
+
+### Recursive Self-Improvement
+
+Sakana AI · Periodic Labs · Ricursive Intelligence · Google DeepMind · Recursive Superintelligence · Discovery Loop · OpenRSI Index
+
+* Awesome Recursive Self Improvement
+
+### Computer-Use Agents
+
+Hark · General Agents
+
+### Formal Verification & Proving
+
+Theorem Labs · Dafny · Lean · F*
+
+### Digital Twins
+
+Meta (Tribe v2) · Palantir
+
+### Industrial AI
+
+Forgis · Foundry
+
+### Products
+
+Roam Virtual Office · Twelve Labs · SpaceXAI
+
+### Investors
+
+Sarah Guo · Soumith Chintala · Sigil Wen · Logan Kilpatrick
+
+### Academic Labs
+
+Agentic Learning Lab · Torr Vision Group · Princeton NAM · GRASP Lab · ETH Zurich Agentic Systems Lab · AMOLF (Netherlands) · MIT Media Lab · Physics of Complex Systems Lab (EPFL) · Lumia Lab (SJTU) · Tufa Labs
+
+### Institutes
+
+Active Inference Institute · Centaur Institute for Neurosymbolic AI · AIDDA Institute for Algorithm Discovery · DeepMind Institute · Openmind Institute · Laude Institute · Future of Life Institute · Institute for Foundation Models
+
+### People
+
+**Researchers**
+
+Yann LeCun · Sergey Shumsky · Jiayuan Mao · Randall Balestriero · Danijar Hafner · Michael Stumpf · Jürgen Schmidhuber · Yoon Kim · Kaiming He · Francesco Cagnetta · Neel Nanda
+
+**Zeal**
+
+Claire Wang · Zipeng Fu · Yuandong Tian · Nathan Chen (Discovery Loop)
+
+### Fellowships, Residencies & Grants
+
+* **Fellowships** · Astera Institute, Basis Fellowship, Thiel Fellowship, Baseten Fellowship, Goodfire Fellowship, Apart Research Fellowship
+* **Residencies** · Astera Residency, Adaption Modelling Resident, AllenAI Young Investigators program
+* **Tracking** · Coefficient Giving (grant funder), AISafety.com, Machina Summit, Encode AI for Science
+
+### Research Tools
+
+PRAXIST · VALENCY · LLM-Explorer · Outerloop
+
+### Dissemination References
+
+* Blogs: Alex Wa, Goodfire
+* YouTube coverage: Heejeong Nam
+* Project websites: Junyu Zhang (soft pastel colours)
 
 ### Benchmarks & Research Trackers
 
@@ -207,6 +276,7 @@ Cross-cutting organisations we track that span multiple research directions.
 * [ML Job Interviews: The Ultimate Guide (Silvia Sapora)](https://silviasapora.github.io/blog/ml-interviews.html)
 * [foorilla](https://foorilla.com/) (tech jobs and media hub)
 * [FMHY](https://fmhy.net/) (free resources index)
+* Awesome Swarm Intelligence / Agent Based Modelling
 
 ### Leisure
 
@@ -216,7 +286,7 @@ Cross-cutting organisations we track that span multiple research directions.
 
 ## Target Venues
 
-* **Conferences** · ECCV, CVPR, NeurIPS, ICML, JuliaCon, [AGI Conference](https://agi-conference.org/) (Annual Conference on Artificial General Intelligence)
+* **Conferences** · ECCV, CVPR, NeurIPS, ICML, JuliaCon, [AGI Conference](https://agi-conference.org/) (Annual Conference on Artificial General Intelligence), ICLR, AAAI (Neuro for AI, AI for Neuro), International Conference on World Models, Conference on World Models @ BOOTH
 
 ---
 
