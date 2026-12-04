@@ -250,7 +250,7 @@ Cross-cutting organisations we track that span multiple research directions.
 
 * **Fellowships** · [Astera Institute](https://astera.org/), [Basis Fellowship](https://www.basis.ai/join-us/fellowships/), [Thiel Fellowship](https://thielfellowship.org/), [Base Labs Fellowship](https://labs.baseten.co/fellowship) (Baseten), [Goodfire Fellowship](https://www.goodfire.com/blog/fellowship-fall-25), [Apart Research Fellowship](https://apartresearch.com/fellowships)
 * **Residencies** · [Astera Residency](https://astera.org/residency/), [Adaption Modelling Resident](https://adaptionlabs.ai/careers), [Ai2 Young Investigators](https://allenai.org/young-investigators)
-* **Tracking** · [Coefficient Giving](https://coefficientgiving.org/) (grant funder), [AISafety.com](https://www.aisafety.com/), [MACHINA Summit](https://machinasummit.com/), [Encode: AI for Science](https://encode.pillar.vc/), [Real Deep Research](https://realdeepresearch.github.io/), [SciNet: The Anatomy of Science](https://www.anatomyofscience.com/) (task database for scientific research), [openproblems](https://openproblems.space/) (open research problems by field)
+* **Tracking** · [Coefficient Giving](https://coefficientgiving.org/), [AISafety.com](https://www.aisafety.com/), [MACHINA Summit](https://machinasummit.com/), [Encode: AI for Science](https://encode.pillar.vc/), [Real Deep Research](https://realdeepresearch.github.io/), [SciNet: The Anatomy of Science](https://www.anatomyofscience.com/) (task database for scientific research), [openproblems](https://openproblems.space/) (open research problems by field)
 
 ### Research Tools
 
