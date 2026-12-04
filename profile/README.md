@@ -30,20 +30,20 @@ We develop methods for real-time 3D scene understanding — monocular depth esti
 * [Kelly Yutong He](https://kellyyutonghe.github.io/) (CMU; guided diffusion, SDEdit)
 * [Ying Wang](https://yingwangg.github.io/) (NYU CILVR; latent planning, AdaJEPA)
 * [Ray Wang](https://raywang4.github.io/) (UC Berkeley; Equilibrium Matching, generative vision)
-* Yann LeCun
-* Randall Balestriero
+* [Yann LeCun](http://yann.lecun.com/) (AMI Labs / NYU; JEPA, convolutional networks)
+* [Randall Balestriero](https://randallbalestriero.github.io/) (Brown; LeJEPA, spline theory of deep networks)
 
 **Companies**
 
-[Overworld](https://over.world/) · [Odyssey](https://odyssey.ml/) · [Black Forest Labs](https://bfl.ai/) · [World Labs](https://www.worldlabs.ai/) · [Runway](https://runwayml.com/) · [Skywork AI](https://skywork.ai/) · Sand.ai
+[Overworld](https://over.world/) · [Odyssey](https://odyssey.ml/) · [Black Forest Labs](https://bfl.ai/) · [World Labs](https://www.worldlabs.ai/) · [Runway](https://runwayml.com/) · [Skywork AI](https://skywork.ai/) · [Sand AI](https://sand.ai)
 
 **Readings**
 
 * [Energy-Based Models (MIT, Yilun Du & Shuang Li)](https://energy-based-model.github.io/Energy-based-Model-MIT/)
 * [ICLR 2026 Workshop on World Models](https://iclr.cc/virtual/2026/workshop/10000799)
 * [World Models Explained (Pebblous)](https://blog.pebblous.ai/project/AgenticAI/world-model-rise/en/)
-* Awesome World Model
-* Awesome Latent Space
+* [Awesome World Models](https://github.com/knightnemo/Awesome-World-Models)
+* [Awesome Latent Space](https://github.com/xlyu0106/Awesome-Latent-Space)
 
 ### Neurosymbolic & Hierarchical Reinforcement Learning
 
@@ -60,7 +60,7 @@ We design architectures that combine neural perception with symbolic program ind
 
 **Companies**
 
-[Symbolica](https://symbolica.ai/) · [Logical Intelligence](https://logicalintelligence.com/) · [Symbolic Mind](https://symbolicmind.ai/) · [Sapient Intelligence](https://sapient.inc/) · [Agentic Learning AI Lab](https://agenticlearning.ai/) · [PlantingSpace](https://planting.space/) · [EquiLibre Technologies](https://www.equilibretechnologies.com/) · [AMI Labs](https://amilabs.xyz/) · [Ndea](https://ndea.com/) · [Laude Institute](https://www.laude.org/) · [ARC Prize Foundation](https://arcprize.org/) · [Axiom Math](https://axiommath.ai/) · Ineffable Labs · Adaption · Unconventional AI · AnimaLabs · Noeri.AI · Zyphra
+[Symbolica](https://symbolica.ai/) · [Logical Intelligence](https://logicalintelligence.com/) · [Symbolic Mind](https://symbolicmind.ai/) · [Sapient Intelligence](https://sapient.inc/) · [Agentic Learning AI Lab](https://agenticlearning.ai/) · [PlantingSpace](https://planting.space/) · [EquiLibre Technologies](https://www.equilibretechnologies.com/) · [AMI Labs](https://amilabs.xyz/) · [Ndea](https://ndea.com/) · [Laude Institute](https://www.laude.org/) · [ARC Prize Foundation](https://arcprize.org/) · [Axiom Math](https://axiommath.ai/) · [Ineffable Intelligence](https://www.ineffable.ai/) · [Adaption](https://www.adaptionlabs.ai) · [Unconventional AI](https://unconv.ai/) · [Anima Labs](https://animalabs.ai) · [Noeri](https://noeri.ai) · [Zyphra](https://www.zyphra.com)
 
 **Readings**
 
@@ -79,7 +79,7 @@ We study the internal representations of neural networks to understand *how* and
 
 **Companies**
 
-[Goodfire](https://www.goodfire.ai/) · [Martian](https://withmartian.com/) · [WhiteBox Research](https://www.whiteboxresearch.org/) · [Sakana AI](https://sakana.ai/) · [Nous Research](https://nousresearch.com/) · [J-Space Research](https://jspace.com/) (AI safety) · Timaeus / Resolution · Softmax · Tilde Research · Simplex AI
+[Goodfire](https://www.goodfire.ai/) · [Martian](https://withmartian.com/) · [WhiteBox Research](https://www.whiteboxresearch.org/) · [Sakana AI](https://sakana.ai/) · [Nous Research](https://nousresearch.com/) · [J-Space Research](https://jspace.com/) (AI safety) · [Resolution](https://resolution.org) (formerly Timaeus) · [Softmax](https://softmax.com) · [Tilde Research](https://www.tilderesearch.com) · [Simplex](https://www.simplexaisafety.com)
 
 **Readings**
 
@@ -121,7 +121,7 @@ We contribute to the Julia and Python scientific computing ecosystems, particula
 
 **Companies**
 
-[Cell Bauhaus](https://cellbauhaus.com/) · [Prima Mente](https://www.primamente.com/) · [CZI Virtual Cells Platform](https://virtualcellmodels.cziscience.com/) · [Boltz](https://boltz.bio/) · [Pumas AI](https://pumas.ai) · [Aeolus](https://aeolus.earth/) · [Godela](https://godela.ai/) · [Lazy Dynamics](https://lazydynamics.com/) · Helaina · Goodfire · HHMI · Google DeepMind · Isomorphic Labs · Ginkgo Bioworks · Lila Sciences · InspireHEP · A*STAR SIPGA · Tsinghua journals
+[Cell Bauhaus](https://cellbauhaus.com/) · [Prima Mente](https://www.primamente.com/) · [CZI Virtual Cells Platform](https://virtualcellmodels.cziscience.com/) · [Boltz](https://boltz.bio/) · [Pumas AI](https://pumas.ai) · [Aeolus](https://aeolus.earth/) · [Godela](https://godela.ai/) · [Lazy Dynamics](https://lazydynamics.com/) · [Helaina](https://www.myhelaina.com/) · [Goodfire](https://www.goodfire.ai/) · [HHMI](https://www.hhmi.org/) · [Google DeepMind](https://deepmind.google/) · [Isomorphic Labs](https://www.isomorphiclabs.com/) · [Ginkgo Bioworks](https://www.ginkgo.bio/) · [Lila Sciences](https://www.lila.ai/) · [INSPIRE-HEP](https://inspirehep.net/) · A*STAR SIPGA · [SciOpen](https://www.sciopen.com/) (Tsinghua University Press journals)
 
 ### Human Centered AI & Mixed Reality
 
@@ -139,7 +139,7 @@ and real-time 3D rendering pipelines for accessible immersive experiences.
 
 **Companies**
 
-[Hume AI](https://www.hume.ai/) · [Humans&](https://humansand.ai/) · [Infold Games](https://www.infoldgames.com/en/home) · [Game Science](https://www.gamesci.com.cn/) · [Ubisoft](https://www.ubisoft.com/) · [Scopely](https://www.scopely.com/) · [CodeWeavers](https://www.codeweavers.com/) · World Labs · Neuralink · Sand.ai · Overworld · Odyssey · Runway
+[Hume AI](https://www.hume.ai/) · [Humans&](https://humansand.ai/) · [Infold Games](https://www.infoldgames.com/en/home) · [Game Science](https://www.gamesci.com.cn/) · [Ubisoft](https://www.ubisoft.com/) · [Scopely](https://www.scopely.com/) · [CodeWeavers](https://www.codeweavers.com/) · [World Labs](https://www.worldlabs.ai/) · [Neuralink](https://neuralink.com/) · [Sand AI](https://sand.ai) · [Overworld](https://over.world/) · [Odyssey](https://odyssey.ml/) · [Runway](https://runwayml.com/)
 
 ### Embodied AI
 
@@ -153,7 +153,7 @@ We investigate agents that act in the physical world - dexterous manipulation, v
 
 **Companies**
 
-[XPENG Robotics](https://www.xpeng.com/) · [1X](https://www.1x.tech/) · [Figure](https://www.figure.ai/) · [Physical Intelligence](https://www.physicalintelligence.company/) · [Waymo](https://waymo.com/) · [Menlo Research](https://menlo.ai/) (ASIMOV) · [Sharpa](https://www.sharpa.com/) · [Halter](https://www.halterhq.com/) · [Anduril](https://www.anduril.com/) · [Palantir](https://www.palantir.com/) · [Northwood Space](https://www.northwoodspace.io/) · [P-1 AI](https://p-1.ai/) · Keen Technologies · Reward AI · Sunday Robotics · Dream Labs · Allen Institute
+[XPENG Robotics](https://www.xpeng.com/) · [1X](https://www.1x.tech/) · [Figure](https://www.figure.ai/) · [Physical Intelligence](https://www.physicalintelligence.company/) · [Waymo](https://waymo.com/) · [Menlo Research](https://menlo.ai/) (ASIMOV) · [Sharpa](https://www.sharpa.com/) · [Halter](https://www.halterhq.com/) · [Anduril](https://www.anduril.com/) · [Palantir](https://www.palantir.com/) · [Northwood Space](https://www.northwoodspace.io/) · [P-1 AI](https://p-1.ai/) · [Keen Technologies](https://keenagi.com/) · [Reward AI](https://www.rewardai.com/) · [Sunday Robotics](https://www.sunday.ai/) · [Dream Labs](https://dreamlabs.ai/) · [Allen Institute](https://alleninstitute.org/)
 
 ### AI Scientists & Agentic Evaluation
 
@@ -196,70 +196,70 @@ Cross-cutting organisations we track that span multiple research directions.
 
 ### Compute Infrastructure
 
-[SF Compute](https://sfcompute.com/) · [Cast AI](https://cast.ai/) · [Prime Intellect](https://www.primeintellect.ai/) · National Compute · Baseten
+[SF Compute](https://sfcompute.com/) · [Cast AI](https://cast.ai/) · [Prime Intellect](https://www.primeintellect.ai/) · [National Compute](https://nationalcompute.com/) · [Baseten](https://www.baseten.co/)
 
 ### Recursive Self-Improvement
 
-Sakana AI · Periodic Labs · Ricursive Intelligence · Google DeepMind · Recursive Superintelligence · Discovery Loop · OpenRSI Index
+[Sakana AI](https://sakana.ai/) · [Periodic Labs](https://periodic.com) · [Ricursive Intelligence](https://ricursive.com) · [Google DeepMind](https://deepmind.google/) · [Recursive Superintelligence](https://recursive.com) · [Discovery Loop](https://www.discoveryloop.com/) · [OpenRSI Index](https://index.openrsi.foundation/index.html)
 
 * Awesome Recursive Self Improvement
 
 ### Computer-Use Agents
 
-Hark · General Agents
+[Hark](https://hark.com/) · [General Agents](https://generalagents.com)
 
 ### Formal Verification & Proving
 
-Theorem Labs · Dafny · Lean · F*
+[Theorem](https://theorem.dev) · [Dafny](https://dafny.org) · [Lean](https://lean-lang.org) · [F*](https://fstar-lang.org)
 
 ### Digital Twins
 
-Meta (Tribe v2) · Palantir
+[Meta TRIBE v2](https://github.com/facebookresearch/tribev2) · [Palantir](https://www.palantir.com/)
 
 ### Industrial AI
 
-Forgis · Foundry
+[Forgis](https://www.forgis.com/) · Foundry
 
 ### Products
 
-Roam Virtual Office · Twelve Labs · SpaceXAI
+[Roam Virtual Office](https://ro.am/) · [TwelveLabs](https://www.twelvelabs.io/) · [SpaceXSI](https://spacexsi.com/) (formerly SpaceXAI)
 
 ### Investors
 
-Sarah Guo · Soumith Chintala · Sigil Wen · Logan Kilpatrick
+[Sarah Guo](https://sarahguo.com/) · [Soumith Chintala](https://soumith.ch/) · [Sigil Wen](https://sigilwen.ca/) · [Logan Kilpatrick](https://logank.ai/)
 
 ### Academic Labs
 
-Agentic Learning Lab · Torr Vision Group · Princeton NAM · GRASP Lab · ETH Zurich Agentic Systems Lab · AMOLF (Netherlands) · MIT Media Lab · Physics of Complex Systems Lab (EPFL) · Lumia Lab (SJTU) · Tufa Labs
+[Agentic Learning AI Lab](https://agenticlearning.ai/) (NYU) · [Torr Vision Group](https://torrvision.com/) (Oxford) · [Princeton NAM](https://nam.ai.princeton.edu/) (Natural and Artificial Minds) · [GRASP Lab](https://www.grasp.upenn.edu/) (UPenn) · [Agentic Systems Lab](https://agenticsystemslab.org/) (ETH Zurich) · [AMOLF](https://amolf.nl/) (Netherlands) · [MIT Media Lab](https://www.media.mit.edu/) · [Physics of Complex Systems Lab](https://www.epfl.ch/labs/pcsl/) (EPFL) · [LUMIA Lab](https://lumia-group.github.io/) (SJTU) · [Tufa Labs](https://tufalabs.ai/)
 
 ### Institutes
 
-Active Inference Institute · Centaur Institute for Neurosymbolic AI · AIDDA Institute for Algorithm Discovery · DeepMind Institute · Openmind Institute · Laude Institute · Future of Life Institute · Institute for Foundation Models
+[Active Inference Institute](https://www.activeinference.institute/) · [Centaur AI Institute](https://www.centaurinstitute.org/) · [AIDDA Institute](https://algorithmdiscovery.org/) (AI Driven Discovery of Algorithms) · [DeepMind Institute](https://institute.deepmind.com/) · [Openmind Research Institute](https://www.openmindresearch.org/) · [Laude Institute](https://www.laude.org/) · [Future of Life Institute](https://futureoflife.org/) · [Institute of Foundation Models](https://ifm.ai/) (MBZUAI)
 
 ### People
 
 **Researchers**
 
-Yann LeCun · Sergey Shumsky · Jiayuan Mao · Randall Balestriero · Danijar Hafner · Michael Stumpf · Jürgen Schmidhuber · Yoon Kim · Kaiming He · Francesco Cagnetta · Neel Nanda
+[Yann LeCun](http://yann.lecun.com/) · [Sergey Shumsky](https://www.mathnet.ru/eng/person183523) · [Jiayuan Mao](https://jiayuanm.com/) · [Randall Balestriero](https://randallbalestriero.github.io/) · [Danijar Hafner](https://danijar.com/) · [Michael Stumpf](https://tsbg.squarespace.com/) · [Jürgen Schmidhuber](https://people.idsia.ch/~juergen/) · [Yoon Kim](https://people.csail.mit.edu/yoonkim/) · [Kaiming He](https://people.csail.mit.edu/kaiming/) · [Francesco Cagnetta](https://fracagnetta.github.io/) · [Neel Nanda](https://www.neelnanda.io/)
 
 **Zeal**
 
-Claire Wang · Zipeng Fu · Yuandong Tian · Nathan Chen (Discovery Loop)
+Claire Wang · [Zipeng Fu](https://zipengfu.github.io/) · [Yuandong Tian](https://yuandong-tian.com/) · Nathan Chen
 
 ### Fellowships, Residencies & Grants
 
-* **Fellowships** · Astera Institute, Basis Fellowship, Thiel Fellowship, Baseten Fellowship, Goodfire Fellowship, Apart Research Fellowship
-* **Residencies** · Astera Residency, Adaption Modelling Resident, AllenAI Young Investigators program
-* **Tracking** · Coefficient Giving (grant funder), AISafety.com, Machina Summit, Encode AI for Science
+* **Fellowships** · [Astera Institute](https://astera.org/), [Basis Fellowship](https://www.basis.ai/join-us/fellowships/), [Thiel Fellowship](https://thielfellowship.org/), [Base Labs Fellowship](https://labs.baseten.co/fellowship) (Baseten), [Goodfire Fellowship](https://www.goodfire.com/blog/fellowship-fall-25), [Apart Research Fellowship](https://apartresearch.com/fellowships)
+* **Residencies** · [Astera Residency](https://astera.org/residency/), [Adaption Modelling Resident](https://adaptionlabs.ai/careers), [Ai2 Young Investigators](https://allenai.org/young-investigators)
+* **Tracking** · [Coefficient Giving](https://coefficientgiving.org/) (grant funder), [AISafety.com](https://www.aisafety.com/), [MACHINA Summit](https://machinasummit.com/), [Encode: AI for Science](https://encode.pillar.vc/)
 
 ### Research Tools
 
-PRAXIST · VALENCY · LLM-Explorer · Outerloop
+[PRAXIST](https://github.com/sapientinc/PRAXIST) · [Valency](https://www.valency.io/) · LLM-Explorer · [Outerloop](https://outerloop.science/)
 
 ### Dissemination References
 
-* Blogs: Alex Wa, Goodfire
-* YouTube coverage: Heejeong Nam
+* Blogs: [Alex Wa](https://djdumpling.github.io/), [Goodfire](https://www.goodfire.ai/)
+* YouTube coverage: [Heejeong Nam](https://hazel-heejeong-nam.github.io/)
 * Project websites: Junyu Zhang (soft pastel colours)
 
 ### Benchmarks & Research Trackers
@@ -286,7 +286,7 @@ PRAXIST · VALENCY · LLM-Explorer · Outerloop
 
 ## Target Venues
 
-* **Conferences** · ECCV, CVPR, NeurIPS, ICML, JuliaCon, [AGI Conference](https://agi-conference.org/) (Annual Conference on Artificial General Intelligence), ICLR, AAAI (Neuro for AI, AI for Neuro), International Conference on World Models, Conference on World Models @ BOOTH
+* **Conferences** · ECCV, CVPR, NeurIPS, ICML, JuliaCon, [AGI Conference](https://agi-conference.org/) (Annual Conference on Artificial General Intelligence), [ICLR](https://iclr.cc/), [AAAI](https://aaai.org/conference/aaai/) ([Neuro for AI & AI for Neuro workshop](https://neuroai-multimodal-workshop.github.io/)), [International Conference on World Models](https://icwm.cc/), [World Models @ Booth](https://wm-booth.org/)
 
 ---
 
