@@ -244,7 +244,7 @@ Cross-cutting organisations we track that span multiple research directions.
 
 **Zeal**
 
-Claire Wang · [Zipeng Fu](https://zipengfu.github.io/) · [Yuandong Tian](https://yuandong-tian.com/) · [Nathan Chen](https://nathanchen.me/)
+[Claire Wang](https://www.clairebookworm.com/) · [Zipeng Fu](https://zipengfu.github.io/) · [Yuandong Tian](https://yuandong-tian.com/) · [Nathan Chen](https://nathanchen.me/)
 
 ### Fellowships, Residencies & Grants
 
